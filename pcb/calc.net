@@ -1,0 +1,2413 @@
+(export 
+  (version "D")
+  (design
+    (source "calc_skidl.py")
+    (date "11/21/2026 10:53 PM")
+    (tool "SKiDL (3.0.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../calc_skidl.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "C1")
+      (value "10uF_16V")
+      (description "Electrolytic capacitor")
+      (footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+      (fields
+        (field
+          (name "Description") "Electrolytic capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "NlDgvDv5QJ")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "C_Polarized"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "353eade2-f900-5976-9658-aef1e8663972"))
+    (comp
+      (ref "C2")
+      (value "100nF")
+      (description "Ceramic capacitor")
+      (footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+      (fields
+        (field
+          (name "Description") "Ceramic capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "5CvspjwDVR")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "42c895fd-5c93-50df-afb3-b4541e0e57a3"))
+    (comp
+      (ref "C3")
+      (value "10uF_16V")
+      (description "Electrolytic capacitor")
+      (footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+      (fields
+        (field
+          (name "Description") "Electrolytic capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "auYy6XTQxf")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "C_Polarized"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "dcc56806-e6bb-5091-9b9c-c073ba6999f7"))
+    (comp
+      (ref "C4")
+      (value "100nF")
+      (description "Ceramic capacitor")
+      (footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+      (fields
+        (field
+          (name "Description") "Ceramic capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "OYGpKFqosu")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "312c5f62-0346-56e3-8bc9-22b381fdf342"))
+    (comp
+      (ref "C5")
+      (value "100nF")
+      (description "Ceramic capacitor")
+      (footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+      (fields
+        (field
+          (name "Description") "Ceramic capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "_7P1AgXux4")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "C"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "030f2779-20bb-5adc-a2ac-e2bd867001a4"))
+    (comp
+      (ref "C6")
+      (value "47uF_10V")
+      (description "Electrolytic capacitor")
+      (footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+      (fields
+        (field
+          (name "Description") "Electrolytic capacitor")
+        (field
+          (name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "I_czgsBMXJ")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "C_Polarized"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c75b810f-f381-54db-981e-66c6215777b2"))
+    (comp
+      (ref "D1")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ggc2xajeO7")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "784cfaa6-1d69-50c3-8405-be41ea465a7c"))
+    (comp
+      (ref "D10")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "lhZu97SVJn")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "041b0f1c-44da-587e-8879-77239b359e7d"))
+    (comp
+      (ref "D11")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "TE5w0212s9")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "5d7dfd05-65ee-5f03-b5e1-8d1d86b51c2e"))
+    (comp
+      (ref "D12")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "SQImzGI9O0")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "2455e2b0-061c-56ae-b7db-2ccfefd531f4"))
+    (comp
+      (ref "D13")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "LVTwMDylfg")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "208ae16d-e5ae-5718-874d-0cf63a91f5fe"))
+    (comp
+      (ref "D14")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "YIntPaUJxJ")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "2d7ed6ed-1a1b-5816-80bf-0840340637c0"))
+    (comp
+      (ref "D15")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "cem_vbGjL2")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "31315e46-ad90-568c-8179-71b80c8255ab"))
+    (comp
+      (ref "D16")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "X1f0m_EvTh")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "77dca369-b260-5b53-9ab6-660ceb94d99a"))
+    (comp
+      (ref "D17")
+      (value "1N5819")
+      (description "Schottky diode")
+      (footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Schottky diode")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "06u7ZSJfsj")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D_Schottky"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "de2e79e0-7d56-5d7a-bb25-2303ebd6fbe3"))
+    (comp
+      (ref "D2")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "A_h3Hm4nEB")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4e50d97d-ded9-52f5-821c-4bbcc91fba73"))
+    (comp
+      (ref "D3")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "8b3_6Ugtfv")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "6165ff72-912f-52f5-b786-ba2354537282"))
+    (comp
+      (ref "D4")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Boqt6DQNqa")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "bdc30f45-e251-5c9d-bd90-bfc51e826f66"))
+    (comp
+      (ref "D5")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "n63TB9iJZA")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "af7931d1-23b8-536c-bc92-315e66479666"))
+    (comp
+      (ref "D6")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "oJeIIJvbX9")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "1ac7ea90-8e01-576e-82d1-7212ff82ad88"))
+    (comp
+      (ref "D7")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "6d1MNTVbiC")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "fca8fc34-38b4-5f92-acdc-f621de7ff444"))
+    (comp
+      (ref "D8")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "xn2ol_A0VU")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "13b66abc-cce3-5eab-a904-815b9da590bb"))
+    (comp
+      (ref "D9")
+      (value "1N4148")
+      (description "Diode (pin1=K cathode, pin2=A anode)")
+      (footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Diode (pin1=K cathode, pin2=A anode)")
+        (field
+          (name "Footprint") "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7mMsi6HOTd")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "D"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "945f57d6-4f96-5deb-b683-34ecd5a5e70f"))
+    (comp
+      (ref "H1")
+      (value "M3")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3_Pad")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "1gqL6AaSmr")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:214"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MountingHole_Pad"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "56eb1a3b-20f3-5856-ad25-0847d7cafa29"))
+    (comp
+      (ref "H2")
+      (value "M3")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3_Pad")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "_GGvoGPpQn")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:214"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MountingHole_Pad"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "347caace-dbbc-5121-a231-8b8ff577e898"))
+    (comp
+      (ref "H3")
+      (value "M3")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3_Pad")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "8k5cJ7vDpc")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:214"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MountingHole_Pad"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "3fc0748f-c9fd-50a6-bf49-bf3eb064f38c"))
+    (comp
+      (ref "H4")
+      (value "M3")
+      (description "")
+      (footprint "MountingHole:MountingHole_3.2mm_M3_Pad")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3_Pad")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "W27nvVxkTt")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:214"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MountingHole_Pad"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "0765bcbb-b2c3-5ed9-b195-6b3da21e49d0"))
+    (comp
+      (ref "J1")
+      (value "TN9K_LEFT_1x24")
+      (description "")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x24_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x24_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "v7h_KVkjTi")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:95"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TangNano9K_Left"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c25f50d8-79b6-5cb9-992a-66e9f69a16fb"))
+    (comp
+      (ref "J2")
+      (value "TN9K_RIGHT_1x24")
+      (description "")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x24_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x24_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "jWYOXNS66M")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:98"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TangNano9K_Right"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e4ef1c3c-32e5-57c9-ba7d-849bb3339755"))
+    (comp
+      (ref "J3")
+      (value "TFT_1.8in_ST7735")
+      (description "")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "EvkkDSk0kY")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:162"))
+      (libsource
+        (lib "NO_LIB")
+        (part "ST7735_1x08"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f815fe05-e20a-5025-b9a3-cb12ec2de1bf"))
+    (comp
+      (ref "J4")
+      (value "LiPo_1S")
+      (description "")
+      (footprint "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7ggLY1TJPB")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:196"))
+      (libsource
+        (lib "NO_LIB")
+        (part "BAT_JST_PH2"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "6be7b985-9cf4-552d-a6fc-d4372266d8db"))
+    (comp
+      (ref "J5")
+      (value "EXPANSION")
+      (description "")
+      (footprint "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ZrL6tQ9HjI")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:179"))
+      (libsource
+        (lib "NO_LIB")
+        (part "EXP_1x06"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "cd3f7c0c-6182-56f0-b0c3-d4a0932447c0"))
+    (comp
+      (ref "JP1")
+      (value "BL_SEL")
+      (description "")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "9Fb3Hrjtf8")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:169"))
+      (libsource
+        (lib "NO_LIB")
+        (part "Jumper_3_Bridged12"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "a1877ef5-6106-5560-903b-1744c779b9c9"))
+    (comp
+      (ref "JP2")
+      (value "TFT_VCC_SEL")
+      (description "")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "2P4Hcym54X")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:174"))
+      (libsource
+        (lib "NO_LIB")
+        (part "Jumper_3_Bridged12"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4ea2361a-40f6-535c-bb36-3ad6322f8785"))
+    (comp
+      (ref "R1")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "EYCkZU7jDb")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "43ddf2b9-89b2-5c55-95e3-3c580e18a177"))
+    (comp
+      (ref "R10")
+      (value "10k_DNP")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "mh270DHCeY")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "de194c6c-b327-502d-9846-2bde3907a890"))
+    (comp
+      (ref "R11")
+      (value "47")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "dJIVFfgmfD")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c6a7ffc0-a46b-548d-ad62-8031ce4a8399"))
+    (comp
+      (ref "R2")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "1HXbzpn67Q")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4de2f42f-31cb-535a-a526-96eeea4e2dba"))
+    (comp
+      (ref "R3")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "AcpjeAag3E")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "80aab263-0d3b-54bc-a47f-246f6f1f3953"))
+    (comp
+      (ref "R4")
+      (value "100")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "YGnr9jNWqR")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b234d15e-6b35-56f1-96a3-ea8ca6abd9ab"))
+    (comp
+      (ref "R5")
+      (value "33")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "5keV5SScUB")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e435534b-1454-5b16-9414-625447ec48a9"))
+    (comp
+      (ref "R6")
+      (value "33")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BzlU4EUjEg")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "47da819e-b15f-5712-a2fc-bd4edf1ddb90"))
+    (comp
+      (ref "R7")
+      (value "10k_DNP")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "MBgKl6bnUu")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "81d8d178-1e33-5f08-af74-e3bd2a463208"))
+    (comp
+      (ref "R8")
+      (value "10k_DNP")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "f9ySZmJzsQ")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "a4011e8e-224e-5790-b695-8db7c41d6018"))
+    (comp
+      (ref "R9")
+      (value "10k_DNP")
+      (description "Resistor")
+      (footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+      (fields
+        (field
+          (name "Description") "Resistor")
+        (field
+          (name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "uUxEboHfCr")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "R"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "a9761764-9408-5902-9043-c16565bb9715"))
+    (comp
+      (ref "SW1")
+      (value "KEY_7")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "A9r52gzXeS")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "5f10e09d-93b6-5682-bffe-c6d2735c0c3b"))
+    (comp
+      (ref "SW10")
+      (value "KEY_2")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "n6bhlkHbKH")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "19b52953-b4b9-51c2-a0f5-c821a3264ff0"))
+    (comp
+      (ref "SW11")
+      (value "KEY_3")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "q8RlTTc6FB")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "fa05ffd0-7f12-5a5f-88c5-6fc7b517c9bb"))
+    (comp
+      (ref "SW12")
+      (value "KEY_SUB")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "9MtaxpQXZt")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "921256a4-c1a0-5a08-bcbb-cdc07b52b5ed"))
+    (comp
+      (ref "SW13")
+      (value "KEY_C")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "aDw8MoCCMG")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "7be7cf1d-ac6d-50b9-8991-3bde7d46a6ca"))
+    (comp
+      (ref "SW14")
+      (value "KEY_0")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "bPN2edjueK")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f4550b1a-e545-5231-ae27-0dc421b29cd5"))
+    (comp
+      (ref "SW15")
+      (value "KEY_EQ")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "xot4HDUOXa")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "545975a0-fe26-51e0-a56d-3d3637829f7a"))
+    (comp
+      (ref "SW16")
+      (value "KEY_ADD")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "iayk7jRjWG")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b2887dcf-880a-5f70-8424-c3821721fa87"))
+    (comp
+      (ref "SW17")
+      (value "SS12D00_POWER")
+      (description "")
+      (footprint "Button_Switch_THT:SW_Slide_1P2T_CK_OS102011MS2Q")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_Slide_1P2T_CK_OS102011MS2Q")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BjZAjnKroP")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:203"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_SPDT"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "1edd6994-824a-53e7-922a-8e4b7b72dcae"))
+    (comp
+      (ref "SW2")
+      (value "KEY_8")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "YB6g3FlKK6")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "24cb5580-56ae-5adb-8507-7600bc6ef6a2"))
+    (comp
+      (ref "SW3")
+      (value "KEY_9")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "KcCvjEQoy_")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e8c750c8-f4ad-56d9-9bcb-3f7dbea715dd"))
+    (comp
+      (ref "SW4")
+      (value "KEY_DIV")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "uuTpxDW3QX")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "14f75445-6dfb-535a-bcb2-7c7682024f1e"))
+    (comp
+      (ref "SW5")
+      (value "KEY_4")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "5OMokuF4w5")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "2443d60d-e702-5de6-9062-8b9b31b6d858"))
+    (comp
+      (ref "SW6")
+      (value "KEY_5")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "4YCLYVCgfE")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "31893822-ebcf-5914-87bc-586a9fc79be8"))
+    (comp
+      (ref "SW7")
+      (value "KEY_6")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "bFmLkPEu7S")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "edc8fa3f-9c67-5f50-9b6c-ac5047c08f44"))
+    (comp
+      (ref "SW8")
+      (value "KEY_MUL")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "17yJ4dtKPg")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c8767c51-ba6b-5e43-b89f-dadb705bb694"))
+    (comp
+      (ref "SW9")
+      (value "KEY_1")
+      (description "Tactile switch 12x12 mm")
+      (footprint "Button_Switch_THT:SW_PUSH_12mm")
+      (fields
+        (field
+          (name "Description") "Tactile switch 12x12 mm")
+        (field
+          (name "Footprint") "Button_Switch_THT:SW_PUSH_12mm")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "pDXXcGtW_5")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:62"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SW_Push"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f413f8eb-123c-58fc-8712-1ef8606a5d3c"))
+    (comp
+      (ref "U1")
+      (value "TP4056_TypeC_DW01")
+      (description "")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "rumCvB2XVz")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:199"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TP4056_Module"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "21352afa-724b-5303-94ff-292229277652"))
+    (comp
+      (ref "U2")
+      (value "MT3608_set_5V0")
+      (description "")
+      (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+      (fields
+        (field
+          (name "Description"))
+        (field
+          (name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "hE_yTkLmdX")
+        (field
+          (name "SKiDL Line") "calc_skidl.py:206"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MT3608_Module"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "ec8fa267-4e04-590b-af6a-1fa6830bc98c")))
+  (nets
+    (net
+      (code 1)
+      (name "+3V3")
+      (class "Default")
+      (node
+        (ref "C3")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "C4")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J2")
+        (pin "24")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J5")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "JP1")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "JP2")
+        (pin "3")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R10")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R7")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R8")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R9")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 2)
+      (name "+5V")
+      (class "Default")
+      (node
+        (ref "C1")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "C2")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "C6")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D17")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J2")
+        (pin "18")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "JP2")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 3)
+      (name "BAT+")
+      (class "Default")
+      (node
+        (ref "J4")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 4)
+      (name "BAT-")
+      (class "Default")
+      (node
+        (ref "J4")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "3")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 5)
+      (name "BOOST_5V")
+      (class "Default")
+      (node
+        (ref "D17")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "3")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 6)
+      (name "EXP_IO35")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "14")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J5")
+        (pin "4")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 7)
+      (name "EXP_IO40")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "13")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J5")
+        (pin "3")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 8)
+      (name "EXP_IO41")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "15")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J5")
+        (pin "5")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 9)
+      (name "EXP_IO42")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "16")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J5")
+        (pin "6")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 10)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "C1")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "C2")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "C3")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "C4")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "C5")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "C6")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "H1")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "H2")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "H3")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "H4")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J2")
+        (pin "23")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J3")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J5")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "4")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "4")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 11)
+      (name "KEY_R0C0")
+      (class "Default")
+      (node
+        (ref "D1")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW1")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 12)
+      (name "KEY_R0C1")
+      (class "Default")
+      (node
+        (ref "D2")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW2")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 13)
+      (name "KEY_R0C2")
+      (class "Default")
+      (node
+        (ref "D3")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW3")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 14)
+      (name "KEY_R0C3")
+      (class "Default")
+      (node
+        (ref "D4")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW4")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 15)
+      (name "KEY_R1C0")
+      (class "Default")
+      (node
+        (ref "D5")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW5")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 16)
+      (name "KEY_R1C1")
+      (class "Default")
+      (node
+        (ref "D6")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW6")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 17)
+      (name "KEY_R1C2")
+      (class "Default")
+      (node
+        (ref "D7")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW7")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 18)
+      (name "KEY_R1C3")
+      (class "Default")
+      (node
+        (ref "D8")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW8")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 19)
+      (name "KEY_R2C0")
+      (class "Default")
+      (node
+        (ref "D9")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW9")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 20)
+      (name "KEY_R2C1")
+      (class "Default")
+      (node
+        (ref "D10")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW10")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 21)
+      (name "KEY_R2C2")
+      (class "Default")
+      (node
+        (ref "D11")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW11")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 22)
+      (name "KEY_R2C3")
+      (class "Default")
+      (node
+        (ref "D12")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW12")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 23)
+      (name "KEY_R3C0")
+      (class "Default")
+      (node
+        (ref "D13")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW13")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 24)
+      (name "KEY_R3C1")
+      (class "Default")
+      (node
+        (ref "D14")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW14")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 25)
+      (name "KEY_R3C2")
+      (class "Default")
+      (node
+        (ref "D15")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW15")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 26)
+      (name "KEY_R3C3")
+      (class "Default")
+      (node
+        (ref "D16")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW16")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 27)
+      (name "KP_COL0_N")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "9")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R7")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW1")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW13")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW5")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW9")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 28)
+      (name "KP_COL1_N")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "10")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R8")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW10")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW14")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW2")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW6")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 29)
+      (name "KP_COL2_N")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "11")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R9")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW11")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW15")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW3")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW7")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 30)
+      (name "KP_COL3_N")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "12")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R10")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW12")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW16")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW4")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "SW8")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 31)
+      (name "KP_ROW0_N")
+      (class "Default")
+      (node
+        (ref "D1")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D2")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D3")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D4")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R1")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 32)
+      (name "KP_ROW0_N_FPGA")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "5")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R1")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 33)
+      (name "KP_ROW1_N")
+      (class "Default")
+      (node
+        (ref "D5")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D6")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D7")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D8")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R2")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 34)
+      (name "KP_ROW1_N_FPGA")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "6")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R2")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 35)
+      (name "KP_ROW2_N")
+      (class "Default")
+      (node
+        (ref "D10")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D11")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D12")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D9")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R3")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 36)
+      (name "KP_ROW2_N_FPGA")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "7")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R3")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 37)
+      (name "KP_ROW3_N")
+      (class "Default")
+      (node
+        (ref "D13")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D14")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D15")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "D16")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R4")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 38)
+      (name "KP_ROW3_N_FPGA")
+      (class "Default")
+      (node
+        (ref "J1")
+        (pin "8")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R4")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 39)
+      (name "LCD_BL_FPGA")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "22")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R11")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 40)
+      (name "LCD_BL_R")
+      (class "Default")
+      (node
+        (ref "JP1")
+        (pin "3")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R11")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 41)
+      (name "LCD_CS_N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "19")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J3")
+        (pin "3")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 42)
+      (name "LCD_DC")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "20")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J3")
+        (pin "5")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 43)
+      (name "LCD_MOSI")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "6")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R6")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 44)
+      (name "LCD_MOSI_FPGA")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "10")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R6")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 45)
+      (name "LCD_RST_N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "21")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J3")
+        (pin "4")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 46)
+      (name "LCD_SCK")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "7")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R5")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 47)
+      (name "LCD_SCK_FPGA")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "11")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "R5")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 48)
+      (name "TFT_LED")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "8")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "JP1")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 49)
+      (name "TFT_VCC")
+      (class "Default")
+      (node
+        (ref "C5")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "J3")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "JP2")
+        (pin "2")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 50)
+      (name "VBAT_OUT")
+      (class "Default")
+      (node
+        (ref "SW17")
+        (pin "1")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U1")
+        (pin "1")
+        (pintype "UNSPECIFIED")))
+    (net
+      (code 51)
+      (name "VBAT_SW")
+      (class "Default")
+      (node
+        (ref "SW17")
+        (pin "2")
+        (pintype "UNSPECIFIED"))
+      (node
+        (ref "U2")
+        (pin "1")
+        (pintype "UNSPECIFIED")))))

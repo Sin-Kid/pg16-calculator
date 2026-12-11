@@ -1,0 +1,29 @@
+# simulation outputs
+*.vvp
+*.vcd
+*.fst
+*.log
+*.ppm
+sim/frame.png
+sim/soc_frame.png
+sim/diff/prog.*
+sim/diff/rtl.txt
+sim/gl/gl_netlist.v
+sim/gl/cells_sim_noblack.v
+sim/gl/*.hex
+# FPGA build directory (prebuilt bitstream lives in fpga/prebuilt/)
+fpga/build/
+# KiCad backups, local settings and intermediate files
+*.kicad_prl
+*-backups/
+_restore_backup*/
+fp-info-cache
+*.dsn
+*.ses
+pcb/kicad/*.svg
+pcb/kicad/gerbers/
+# Python
+__pycache__/
+*.pyc
+# OS
+.DS_Store

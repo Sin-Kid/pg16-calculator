@@ -1,0 +1,257 @@
+// {addr, value} expected DMEM words -- generated, do not edit
+0100FF00  // [0100] = FF00  MOVI -256
+010100FF  // [0101] = 00FF  MOVI 255
+0102FFFF  // [0102] = FFFF  MOVI -1
+01030000  // [0103] = 0000  r0 after MOVI/ADDI/LUI writes (via ADD r2,r0,r0)
+01040000  // [0104] = 0000  r0 stored directly
+0105BE00  // [0105] = BE00  LUI r3,0xBE
+0106BEEF  // [0106] = BEEF  LUI+LLI = 0xBEEF
+0107BE12  // [0107] = BE12  LLI keeps rd[15:8]
+01080061  // [0108] = 0061  ADD 100+(-3)
+01090067  // [0109] = 0067  SUB 100-(-3)
+010AFF99  // [010A] = FF99  SUB -3-100 = -103
+010B8000  // [010B] = 8000  ADDI 0x7FFF+1 wraps to 0x8000
+010C0000  // [010C] = 0000  ADD 0x8000+0x8000 wraps to 0
+010DF000  // [010D] = F000  AND
+010EFF0F  // [010E] = FF0F  OR
+010F0F0F  // [010F] = 0F0F  XOR
+0110FFEA  // [0110] = FFEA  ADDI 10+(-32) = -22
+01110029  // [0111] = 0029  ADDI 10+31
+0112FFFF  // [0112] = FFFF  ADDI r0+(-1)
+01138001  // [0113] = 8001  SLL by 0
+01148001  // [0114] = 8001  SRL by 0
+01158000  // [0115] = 8000  SLL by 15
+01160001  // [0116] = 0001  SRL by 15 (logical)
+01170010  // [0117] = 0010  SLL by 4
+01180800  // [0118] = 0800  SRL by 4
+01190008  // [0119] = 0008  SLL uses rs2[3:0] (19 -> 3)
+011A0001  // [011A] = 0001  SLT -1 < 1
+011B0000  // [011B] = 0000  SLT 1 < -1
+011C0000  // [011C] = 0000  SLT -1 < -1
+011D0001  // [011D] = 0001  SLT -32768 < 32767
+011E0000  // [011E] = 0000  SLT 32767 < -32768
+011F0009  // [011F] = 0009  reserved opcodes do not modify r1
+0120000C  // [0120] = 000C  forward BEQ/BNE taken + not taken trace
+0121000F  // [0121] = 000F  BNE backward loop sum
+01220000  // [0122] = 0000  BNE loop counter end
+01230003  // [0123] = 0003  BEQ backward loop count
+01240003  // [0124] = 0003  JMP forward/backward path
+01250055  // [0125] = 0055  JAL sub1 executed body
+012600A8  // [0126] = 00A8  JAL link r7 = PC+1
+01270066  // [0127] = 0066  JALR rd=r3 imm=+3 executed sub2
+012800AF  // [0128] = 00AF  JALR link r3 = PC+1
+01290077  // [0129] = 0077  JALR rd==rs1 imm=-5 executed sub3
+012A00B6  // [012A] = 00B6  JALR rd==rs1 link = PC+1
+012B1234  // [012B] = 1234  LOAD back [0x55]
+012C1235  // [012C] = 1235  LOAD [0x4F] (+1)
+012D0000  // [012D] = 0000  LOAD into r0 ignored
+012E0000  // [012E] = 0000  STORE r0 / LOAD max +31 offset
+012FFFF9  // [012F] = FFF9  LOAD -1(r6) of previous result, -7
+00551234  // [0055] = 1234  DMEM[0x55] after STORE 5(r2)
+004F1234  // [004F] = 1234  DMEM[0x4F] after STORE -1(r2)
+013000AA  // [0130] = 00AA  end marker
+00000000  // [0000] = 0000  nothing executed after HALT
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused
+FFFFFFFF  // end / unused

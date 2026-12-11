@@ -1,0 +1,13 @@
+// misc expected values -- generated, do not edit
+00E7  // retired
+0005  // loads
+0034  // stores
+00D4  // halt_pc
+00AA  // r1
+0050  // r2
+1234  // r3
+1235  // r4
+FFF9  // r5
+0131  // r6
+00A8  // r7
+00DB  // program length
