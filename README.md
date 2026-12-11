@@ -52,7 +52,7 @@ flowchart LR
         TB --> LCD["ST7735 controller<br/>font ROM + SPI"]
     end
     KP["4×4 keypad"] --> KEY
-    LCD --> TFT["1.8&quot; TFT 128×160"]
+    LCD --> TFT["1.8 inch TFT<br/>128×160"]
     UART --> PC["USB serial"]
 ```
 
